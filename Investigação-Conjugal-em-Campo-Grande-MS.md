@@ -1,5 +1,4 @@
-A Investigação Conjugal realizada pela **[Comando Detetives](https://comandodetetives.com.br/)** é justamente a maior especialidade da empresa. 
-
+A Investigação Conjugal realizada pela **[Comando Detetives](https://comandodetetives.com.br/)** é justamente a maior especialidade da empresa.
 
 Consiste em uma investigação de infidelidade por meio de **detetive particular em MS**, para descobrir se está ocorrendo ou não traição em um relacionamento em Campo Grande MS.
  
