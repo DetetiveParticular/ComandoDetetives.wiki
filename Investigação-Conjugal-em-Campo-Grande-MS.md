@@ -22,5 +22,6 @@ Não há a menor possibilidade de a pessoa ter um relacionamento fora do casamen
  
 Sendo assim, ao final dos trabalhos é gerado um Relatório Confidencial pela **Comando Detetives**, em arquivo digital criptografado e entregue ao cliente junto à uma senha exclusiva para que somente ele tenha acesso ao arquivo produzido pelo **detetive particular**.
 
+***
 
 A Comando Detetives é uma agência de detetives particulares em Curitiba e Campo Grande MS, especializada em investigação conjugal e na obtenção de provas para processos judiciais.
